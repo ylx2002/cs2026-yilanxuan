@@ -4,6 +4,7 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+.test.py
 
 # macOS and Windows
 .DS_Store
